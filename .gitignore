@@ -1,0 +1,10 @@
+.vscode/
+.idea/
+*.swp
+.DS_Store
+*.a
+*.out
+*.o
+*.iso
+*.bin
+build/kernel

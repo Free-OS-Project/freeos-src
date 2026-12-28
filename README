@@ -1,0 +1,45 @@
+Free OS
+-------
+
+This is the official repository of the Project, Free Operating System, this is an actively maintained project.
+
+Find Your Roles
+===============
+
+    * OS Developer: Start with developing the easiest
+      things in this Operating system like in tools/ or
+      contributing on documentation.
+
+    * Educator/Student: Study the first ever distribution
+      that is user made and uses the Zanop Kernel as the 
+      base for this OS, you can also educate this to your
+      students.
+
+Contributing
+------------
+The file for Contributing can be found at docs/CONTRIBUTING.md.
+
+Code of Conduct
+---------------
+You can find this at docs/RULES.md.
+
+How to compile
+--------------
+
+1. Clone this repository and the zanop-kernel repository and zanop-desktop-os:
+git clone https://github.com/Free-OS-Project/freeos-src.git
+git clone https://github.com/Zanop-Technologies/zanop-desktop-os.git
+git clone https://github.com/Zanop-Technologies/zanop-kernel.git
+cd freeos-src
+
+2. Compile
+make all
+
+3. Run
+make run
+
+License
+=======
+This project is licensed under the GNU Affero General Public Use License Version 3 or-later, full license text may be viewed at COPYING.
+
+This is based of the ZFS guide which is at https://gitland.cc.cd/johnadman/zfs.git.
