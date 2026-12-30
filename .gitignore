@@ -4,7 +4,9 @@
 .DS_Store
 *.a
 *.out
+*.md5
 *.o
+build/
 *.iso
 *.bin
 build/kernel
